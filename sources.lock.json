@@ -6,13 +6,13 @@
   "components": {
     "ctranslate2": {
       "archive": {
-        "sha256": "283c6800475961a13120f8ad2761a00ebe645aac3c155a6794f6d784b1111593",
-        "url": "https://github.com/OpenNMT/CTranslate2/releases/download/v4.9.1/rocm-python-wheels-Linux.zip"
+        "sha256": "0b741b74816c8e7d231517ec64e678be3d9aa2c83d329ab91b94ef6081d4f0e8",
+        "url": "https://github.com/OpenNMT/CTranslate2/releases/download/v4.9.2/rocm-python-wheels-Linux.zip"
       },
       "repository": "OpenNMT/CTranslate2",
-      "revision": "88e735ac42a2a97c7c10daec4e7ce9db49edf562",
-      "tag": "v4.9.1",
-      "version": "4.9.1"
+      "revision": "270f605ba80d3c4dc5a73e6a40351420b3deab25",
+      "tag": "v4.9.2",
+      "version": "4.9.2"
     },
     "faster-whisper": {
       "repository": "SYSTRAN/faster-whisper",
@@ -26,24 +26,24 @@
     },
     "wyoming-faster-whisper": {
       "repository": "OHF-Voice/wyoming-faster-whisper",
-      "revision": "80c7a9e077af65d941dd0a1a2b0aa67c54b84772",
-      "tag": "v3.9.1",
-      "version": "3.9.1",
+      "revision": "5b808965d37b2b5d5e77865f1bb31c1d3a603e9b",
+      "tag": "v3.10.1",
+      "version": "3.10.1",
       "wheel": {
-        "sha256": "36b26d14744bc515cae937f2fc4ad3a60f2a5406bf265452cdfa0759a1e65859",
-        "url": "https://github.com/OHF-Voice/wyoming-faster-whisper/releases/download/v3.9.1/wyoming_faster_whisper-3.9.1-py3-none-any.whl"
+        "sha256": "766a33d83cd24421ec925901a9ceb0f9e505aa1a5fd281ed06b5b1f78efe48c6",
+        "url": "https://github.com/OHF-Voice/wyoming-faster-whisper/releases/download/v3.10.1/wyoming_faster_whisper-3.10.1-py3-none-any.whl"
       }
     }
   },
   "constraints": [
     "av<19"
   ],
-  "resolved_at": "2026-12-03T02:57:33+00:00",
+  "resolved_at": "2026-12-05T12:29:06+00:00",
   "runtime": {
     "architecture": "amd64",
     "image": "docker.io/rocm/dev-ubuntu-24.04:7.2.1@sha256:fe29799baf7b8db986a707110c15579dc0fb6e39d48973fbb82dfc33a0c7e179",
     "rocm_version": "7.2.1",
-    "source": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/88e735ac42a2a97c7c10daec4e7ce9db49edf562/docker/Dockerfile_rocm",
+    "source": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/270f605ba80d3c4dc5a73e6a40351420b3deab25/docker/Dockerfile_rocm",
     "source_sha256": "ecce8fa67ab5bdc3de7554758958d79e4ba102f987904ddf1aa0f08a4a0d3076"
   },
   "schema": 1
