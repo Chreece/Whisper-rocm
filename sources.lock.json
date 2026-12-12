@@ -6,13 +6,13 @@
   "components": {
     "ctranslate2": {
       "archive": {
-        "sha256": "0b741b74816c8e7d231517ec64e678be3d9aa2c83d329ab91b94ef6081d4f0e8",
-        "url": "https://github.com/OpenNMT/CTranslate2/releases/download/v4.9.2/rocm-python-wheels-Linux.zip"
+        "sha256": "3fb8a7c4db333506391e7963d6aab21d2c25857716e9a7ce407601fb3569355d",
+        "url": "https://github.com/OpenNMT/CTranslate2/releases/download/v4.9.3/rocm-python-wheels-Linux.zip"
       },
       "repository": "OpenNMT/CTranslate2",
-      "revision": "270f605ba80d3c4dc5a73e6a40351420b3deab25",
-      "tag": "v4.9.2",
-      "version": "4.9.2"
+      "revision": "d2922925f438c7056d6a746f409333a9b509ecee",
+      "tag": "v4.9.3",
+      "version": "4.9.3"
     },
     "faster-whisper": {
       "repository": "SYSTRAN/faster-whisper",
@@ -38,12 +38,12 @@
   "constraints": [
     "av<19"
   ],
-  "resolved_at": "2026-12-11T19:59:27+00:00",
+  "resolved_at": "2026-12-12T18:48:30+00:00",
   "runtime": {
     "architecture": "amd64",
     "image": "docker.io/rocm/dev-ubuntu-24.04:7.2.1@sha256:fe29799baf7b8db986a707110c15579dc0fb6e39d48973fbb82dfc33a0c7e179",
     "rocm_version": "7.2.1",
-    "source": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/270f605ba80d3c4dc5a73e6a40351420b3deab25/docker/Dockerfile_rocm",
+    "source": "https://raw.githubusercontent.com/OpenNMT/CTranslate2/d2922925f438c7056d6a746f409333a9b509ecee/docker/Dockerfile_rocm",
     "source_sha256": "ecce8fa67ab5bdc3de7554758958d79e4ba102f987904ddf1aa0f08a4a0d3076"
   },
   "schema": 1
