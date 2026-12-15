@@ -26,19 +26,19 @@
     },
     "wyoming-faster-whisper": {
       "repository": "OHF-Voice/wyoming-faster-whisper",
-      "revision": "f631f358d0077c79a638180c1a672bb2d4c68dd6",
-      "tag": "v3.12.0",
-      "version": "3.12.0",
+      "revision": "84d59ddbd4c072b7633ae265d5100f38264c372c",
+      "tag": "v3.13.0",
+      "version": "3.13.0",
       "wheel": {
-        "sha256": "78a816b0d0e82bd8bb8992b5a0baf5b9eb19dd038fd00b844e5eba6b61c3fd37",
-        "url": "https://github.com/OHF-Voice/wyoming-faster-whisper/releases/download/v3.12.0/wyoming_faster_whisper-3.12.0-py3-none-any.whl"
+        "sha256": "f560829121cd2d1287ddc3b09540d416d147f03da61b43749c9c39411c91f942",
+        "url": "https://github.com/OHF-Voice/wyoming-faster-whisper/releases/download/v3.13.0/wyoming_faster_whisper-3.13.0-py3-none-any.whl"
       }
     }
   },
   "constraints": [
     "av<19"
   ],
-  "resolved_at": "2026-12-14T19:54:42+00:00",
+  "resolved_at": "2026-12-15T23:41:24+00:00",
   "runtime": {
     "architecture": "amd64",
     "image": "docker.io/rocm/dev-ubuntu-24.04:7.2.1@sha256:fe29799baf7b8db986a707110c15579dc0fb6e39d48973fbb82dfc33a0c7e179",
